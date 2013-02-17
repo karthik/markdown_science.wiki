@@ -1,31 +1,31 @@
-# [Markdown for Science](wiki)
+# [Markdown for Science](https://github.com/karthikram/markdown_science/wiki)
 ## Basic setup
- *  [Required tools](wiki/Tools-to-support-your-markdown-authoring)
- * [Learn markdown formatting in 3 minutes](wiki/Learn-markdown-in-3-minutes)
+ *  [Required tools](https://github.com/karthikram/markdown_science/wiki/Tools-to-support-your-markdown-authoring)
+ * [Learn markdown formatting in 3 minutes](https://github.com/karthikram/markdown_science/wiki/Learn-markdown-in-3-minutes)
 
 ----
 
 ## Markdown elements
-* [Citations](wiki/citations)
-* [Figures and Images](wiki/figures)
-* [Tables](wiki/tables)
-* [Equations](wiki/equations)
-* [Statistical results](wiki/stats)
+* [Citations](https://github.com/karthikram/markdown_science/wiki/citations)
+* [Figures and Images](https://github.com/karthikram/markdown_science/wiki/figures)
+* [Tables](https://github.com/karthikram/markdown_science/wiki/tables)
+* [Equations](https://github.com/karthikram/markdown_science/wiki/equations)
+* [Statistical results](https://github.com/karthikram/markdown_science/wiki/stats)
 
 ----
 
 ## Advanced formatting
-* [Managing styles](wiki/styles) 
-* [Automating document generation](wiki/auto_doc_gen)
+* [Managing styles](https://github.com/karthikram/markdown_science/wiki/styles) 
+* [Automating document generation](https://github.com/karthikram/markdown_science/wiki/auto_doc_gen)
 
 ----
 
 ## Examples
-* [Simple document](wiki/simple)
-* [Syllabus](wiki/syllabus)
-* [Manuscript](wiki/manuscript)
+* [Simple document](https://github.com/karthikram/markdown_science/wiki/simple)
+* [Syllabus](https://github.com/karthikram/markdown_science/wiki/syllabus)
+* [Manuscript](https://github.com/karthikram/markdown_science/wiki/manuscript)
 
 ----
 
-[**Papers in markdown**](wiki/papers_in_md)
-[Additional resources](wiki/resources)
+[**Papers in markdown**](https://github.com/karthikram/markdown_science/wiki/papers_in_md)
+[Additional resources](https://github.com/karthikram/markdown_science/wiki/resources)
