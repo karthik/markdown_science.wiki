@@ -1,4 +1,3 @@
-
 # Including statistical results in markdown
 
 notes on knitr 

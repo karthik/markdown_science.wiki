@@ -1,4 +1,3 @@
-
 # Adding figures in markdown
 
 

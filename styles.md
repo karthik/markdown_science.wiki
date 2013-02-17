@@ -1,3 +1,2 @@
-
-# Placeholder
+# Using journal citation styles
 

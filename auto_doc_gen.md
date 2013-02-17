@@ -1,4 +1,3 @@
-
 # Automating document generation
 
 
