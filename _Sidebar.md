@@ -2,7 +2,9 @@
 * Basic setup
     * [Tools you'll need](https://github.com/karthikram/markdown_science/wiki/Tools-to-support-your-markdown-authoring)
     * [Learn markdown formatting in 3 minutes](https://github.com/karthikram/markdown_science/wiki/Learn-markdown-in-3-minutes)
+
 ***
+
 * Incorporating various elements into markdown files
     * How to cite papers
     * How to include figures
