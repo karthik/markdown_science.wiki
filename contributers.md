@@ -1,6 +1,6 @@
 # Contributers
 
-(*Please add yourself to this list if you've contributed content to this effort*).
+(_Please add yourself to this list if you've contributed content to this effort_).
 
 * [Karthik Ram](http://inundata.org/)
 * [Yoav Ram](http://yoavram.com/)
