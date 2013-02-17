@@ -27,5 +27,5 @@
 
 ----
 
-[**Papers in markdown**](https://github.com/karthikram/markdown_science/wiki/papers_in_md)
+[**Papers in markdown**](https://github.com/karthikram/markdown_science/wiki/papers_in_md)  
 [Additional resources](https://github.com/karthikram/markdown_science/wiki/resources)
