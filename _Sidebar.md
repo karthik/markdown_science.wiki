@@ -1,7 +1,7 @@
 # [Markdown for Science](/wiki)
 ## Basic setup
- *  [Required tools](https://github.com/karthikram/markdown_science/wiki/Tools-to-support-your-markdown-authoring)
- * [Learn markdown formatting in 3 minutes](https://github.com/karthikram/markdown_science/wiki/Learn-markdown-in-3-minutes)
+ *  [Required tools](wiki/Tools-to-support-your-markdown-authoring)
+ * [Learn markdown formatting in 3 minutes](wiki/Learn-markdown-in-3-minutes)
 
 ----
 
@@ -24,6 +24,7 @@
 * Simple document
 * Syllabus
 * Manuscript
+
 ----
 
 ### Peer-reviewed papers in markdown
