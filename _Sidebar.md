@@ -1,6 +1,6 @@
 # [Markdown for Science](markdown_science/wiki)
 ## Basic setup
-    * [Required tools](https://github.com/karthikram/markdown_science/wiki/Tools-to-support-your-markdown-authoring)
+  [Required tools](https://github.com/karthikram/markdown_science/wiki/Tools-to-support-your-markdown-authoring)
     * [Learn markdown formatting in 3 minutes](https://github.com/karthikram/markdown_science/wiki/Learn-markdown-in-3-minutes)
 
 ----
