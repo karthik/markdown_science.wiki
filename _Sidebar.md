@@ -32,4 +32,4 @@
 
 ----
 
-- [Contributers]((https://github.com/karthikram/markdown_science/wiki/Contributers)
+- [Contributers](https://github.com/karthikram/markdown_science/wiki/Contributers)
