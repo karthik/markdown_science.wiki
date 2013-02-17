@@ -17,6 +17,8 @@ Markdown syntax is extremely simple and you can learn all you need to know withi
 Bold: **some text**
 
 Italics:  _some other text_
+
+Also italics: *this is also italics*
 ```
 
 # Links
@@ -33,11 +35,29 @@ Figures are formatted the same as links but just add a `!` before the square bra
 ![text description](/path/to/image)
 ```
 
+You can have a picture with a link:
+
+```
+[![text description](/path/to/image)](http://twitter.com)
+```
 
 # Horizontal lines
 
 ```
 ***
+```
+
+# Code and verbatim
+
+```
+Inline code: `some code`
+
+Code paragraph:
+
+    some code
+    and another line of code
+    some more code
+
 ```
 
 That's most of the formatting you'll need to get by. I'll get into citation and table formatting on a separate page.
