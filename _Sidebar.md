@@ -6,26 +6,26 @@
 ----
 
 ## Markdown elements
-* [Citations](wiki/citations.md)
-* [Figures and Images](wiki/figures.md)
-* [Tables](wiki/tables.md)
-* [Equations](wiki/equations.md)
-* [Statistical results](wiki/stats.md)
+* [Citations](wiki/citations)
+* [Figures and Images](wiki/figures)
+* [Tables](wiki/tables)
+* [Equations](wiki/equations)
+* [Statistical results](wiki/stats)
 
 ----
 
 ## Advanced formatting
-* [Managing styles](wiki/styles.md) 
-* [Automating document generation](wiki/auto_doc_gen.md)
+* [Managing styles](wiki/styles) 
+* [Automating document generation](wiki/auto_doc_gen)
 
 ----
 
 ## Examples
-* [Simple document](wiki/simple.md)
-* [Syllabus](wiki/syllabus.md)
-* [Manuscript](wiki/manuscript.md)
+* [Simple document](wiki/simple)
+* [Syllabus](wiki/syllabus)
+* [Manuscript](wiki/manuscript)
 
 ----
 
-[**Papers in markdown**](wiki/papers_in_md.md)
-[Additional resources](wiki/resources.md)
+[**Papers in markdown**](wiki/papers_in_md)
+[Additional resources](wiki/resources)
