@@ -56,11 +56,13 @@ or
 ```
 Inline code: `some code`
 
-Code paragraph:
+Code block:
 
-    some code
-    and another line of code
-    some more code
+```
+some code
+and another line of code
+some more code
+```
 
 ```
 
