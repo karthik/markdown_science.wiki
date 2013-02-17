@@ -45,6 +45,10 @@ You can have a picture with a link:
 
 ```
 ***
+
+or 
+
+---
 ```
 
 # Code and verbatim
