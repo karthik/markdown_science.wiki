@@ -27,9 +27,9 @@
 
 ----
 
-[**Papers in markdown**](https://github.com/karthikram/markdown_science/wiki/papers_in_md)  
-[Additional resources](https://github.com/karthikram/markdown_science/wiki/resources)
+* [Real world examples](https://github.com/karthikram/markdown_science/wiki/papers_in_md)  
+* [Additional resources](https://github.com/karthikram/markdown_science/wiki/resources)
 
 ----
 
-* [Contributers]((https://github.com/karthikram/markdown_science/wiki/Contributers)
+- [Contributers]((https://github.com/karthikram/markdown_science/wiki/Contributers)
