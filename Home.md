@@ -7,18 +7,11 @@ If you want to learn more about how git can improve your science, read my [upcom
 
 ## Copying this repo
 
-If you have git installed, simply clone this repo and you'll have a full set of examples to work with locally. Otherwise just hit the `zip` button at the top of the main repo to download a copy.
+If you have git installed, simply clone this repo and you'll have a full set of examples to work with locally. Otherwise just hit the [`zip`](https://github.com/karthikram/markdown_science/archive/master.zip) button at the top of the main repo to download a copy.
 
 ```
 git clone git@github.com:karthikram/markdown_science.git
 ```
 
-
-***  
-
-# Complete examples
-* Writing a short abstract
-* Writing a full manuscript with tables, figures and citations
-* Writing a class syllabus
 
 If you have additional insights or ideas to share, please feel free to contribute (wiki edits are currently open).

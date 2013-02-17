@@ -1,4 +1,4 @@
-To complete your workflow, download and install the following tools
+Markdown is automatically rendered on GitHub and can easily be parsed into a variety of formats including PDF and LaTex. To convert seamlessly to these formats, you'll need a document converter. Pandoc is one such open source tool that is available on all platforms. You'll need to install a local copy to be able to run all the examples in this repo.
 
 # Pandoc
 
@@ -6,10 +6,3 @@ Pandoc is a universal document converter. It works from the command line and you
 
 [Download and install pandoc](http://johnmacfarlane.net/pandoc/installing.html)
 
-# Citation Styles
-
-This repo contains citation styles for most journals. Download a copy of the repo somewhere locally by running:
-
-```
-git clone git://github.com/citation-style-language/styles.git
-```

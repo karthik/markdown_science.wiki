@@ -1,3 +1,5 @@
 
-# Placeholder
+# Adding figures in markdown
+
+
 
