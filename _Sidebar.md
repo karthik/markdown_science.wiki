@@ -1,4 +1,4 @@
-# [Markdown for Science](/wiki)
+# [Markdown for Science](wiki)
 ## Basic setup
  *  [Required tools](wiki/Tools-to-support-your-markdown-authoring)
  * [Learn markdown formatting in 3 minutes](wiki/Learn-markdown-in-3-minutes)
