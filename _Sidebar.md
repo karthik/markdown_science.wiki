@@ -5,6 +5,8 @@
 
 ***
 
+----
+
 * Incorporating various elements into markdown files
     * How to cite papers
     * How to include figures
