@@ -6,8 +6,16 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 [Download and install pandoc](http://johnmacfarlane.net/pandoc/installing.html)
 
-# Texts
+# Standalone applications
+
+## Texts
 [Texts](http://www.texts.io) is rich editor for markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub).
 
-# Marked
+# Web-based applications
+
+## Draft
+[Draft](https://draftin.com) is a web-based markdown editor with cloud sync, image hosting and analytics.
+# Previewers
+
+## Marked
 [Marked](http://markedapp.com) is a markdown previewer for Mac OS.
