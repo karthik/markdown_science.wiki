@@ -8,3 +8,6 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 # Texts
 [Texts](http://www.texts.io) is rich editor for markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub).
+
+# Marked
+[Marked](http://markedapp.com) is a markdown previewer for Mac OS.
