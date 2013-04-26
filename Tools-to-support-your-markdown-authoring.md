@@ -1,21 +1,25 @@
 Markdown is automatically rendered to html GitHub but can easily be parsed into a variety of other formats including PDF and LaTex. To convert seamlessly to these formats, you'll need a document converter. [Pandoc](http://johnmacfarlane.net/pandoc/) is one such open source tool that is available on all platforms. You'll need to install a local copy to be able to run all the examples in this repo.
 
-# Pandoc
+## Pandoc
 
 [Pandoc](http://johnmacfarlane.net/pandoc/) is a universal document converter. It works from the command line and you can quickly convert a document between any two formats. These include nearly all formats commonly used for scientific writing such as Word, Markdown, Latex, HTML and RTF.
 
 [Download and install pandoc](http://johnmacfarlane.net/pandoc/installing.html)
 
-# Standalone applications
+## Standalone applications
 
-## Texts
+### Texts
 [Texts](http://www.texts.io) is rich editor for markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub).
 
-# Web-based applications
+### ByWord
+[ByWord](http://www.bywordapp.com) is a simple text editor for Mac and iOS.
 
-## Draft
+## Web-based applications
+
+### Draft
 [Draft](https://draftin.com) is a web-based markdown editor with cloud sync, image hosting and analytics.
-# Previewers
 
-## Marked
+## Previewers
+
+### Marked
 [Marked](http://markedapp.com) is a markdown previewer for Mac OS.
