@@ -18,6 +18,7 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ### Draft
 [Draft](https://draftin.com) is a web-based markdown editor with cloud sync, image hosting and analytics.
+[Markable](http://markable.in/) is another web-based markdown editor with export and integration options.
 
 ## Previewers
 
