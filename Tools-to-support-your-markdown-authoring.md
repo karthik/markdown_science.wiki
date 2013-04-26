@@ -6,3 +6,5 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 [Download and install pandoc](http://johnmacfarlane.net/pandoc/installing.html)
 
+# Texts
+[Texts](http://www.texts.io) is rich editor for markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub).
