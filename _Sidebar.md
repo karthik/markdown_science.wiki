@@ -33,7 +33,8 @@
 
 ----
 
-## [Workshop](https://github.com/karthikram/markdown_science/wiki/workshop)
+## Workshop
+- [Ideas](https://github.com/karthikram/markdown_science/wiki/workshop)
 ----
 
 - [Contributers](https://github.com/karthikram/markdown_science/wiki/Contributers)
