@@ -9,7 +9,7 @@ Some of the potential outcomes of the workshop include:
 * Notes from discussion about collaboration/synergy between tools
 * List of interesting examples/showcase (GH repositories etc)
 * List of "barriers", "obstacles" etc
-* Ntes from discussion about way forward, applying for grants, etc
+* Notes from discussion about way forward, applying for grants, etc
 
 The event is supported by a 1K Force11 Challenge prize.
 Please contact the organizers[ @houshuang](https://twitter.com/@houshuang) and [@mfenner](https://twitter.com/@mfenner) if you want to give a presentation or demo.
