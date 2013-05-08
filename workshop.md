@@ -11,5 +11,12 @@ Some of the potential outcomes of the workshop include:
 * List of "barriers", "obstacles" etc
 * Notes from discussion about way forward, applying for grants, etc
 
+## Ideas via twitter
+
+@_inundata If you can make it easy (really easy) to add CSS styles to `pre` blocks in Markdown, you'll be my new best friend...
+```
+Use case is adding <span class="highlight"> or <span class="comment"> inside an indented block that triggers <pre>.
+``` from [@swcarpentry](https://twitter.com/swcarpentry/status/332215002675150850)
+
 The event is supported by a 1K Force11 Challenge prize.
 Please contact the organizers[ @houshuang](https://twitter.com/@houshuang) and [@mfenner](https://twitter.com/@mfenner) if you want to give a presentation or demo.
