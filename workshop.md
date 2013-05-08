@@ -9,7 +9,7 @@ Some of the potential outcomes of the workshop include:
 * Comprehensive list of tools/initiatives
 * Notes from discussion about collaboration/synergy between tools
 * List of interesting examples/showcase (GH repositories etc)
-* list of "barriers", "obstacles" etc
+* List of "barriers", "obstacles" etc
 * Ntes from discussion about way forward, applying for grants, etc
 
 The event is supported by a 1K Force11 Challenge prize.
