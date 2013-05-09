@@ -9,10 +9,13 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ## Standalone applications
 
 ### Texts
-[Texts](http://www.texts.io) is rich editor for markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub).
+[Texts](http://www.texts.io) is rich editor for Markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub).
 
 ### ByWord
-[ByWord](http://www.bywordapp.com) is a simple text editor for Mac and iOS.
+[ByWord](http://www.bywordapp.com) is a simple text editor for OS X and iOS.
+
+### Mou
+[Mou](http://mouapp.com) is a simple, free, and powerful Markdown editor/previewer for OS X.
 
 ## Web-based applications
 
@@ -23,4 +26,4 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ## Previewers
 
 ### Marked
-[Marked](http://markedapp.com) is a markdown previewer for Mac OS.
+[Marked](http://markedapp.com) is a markdown previewer for OS X.
