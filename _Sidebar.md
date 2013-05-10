@@ -35,7 +35,7 @@
 
 ## Workshop
 * [Ideas](https://github.com/karthikram/markdown_science/wiki/workshop)
-* [People](https://github.com/karthikram/markdown_science/wiki/people_attending)
+* [People](https://github.com/karthikram/markdown_science/wiki/people-attending)
 
 ----
 
