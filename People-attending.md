@@ -20,3 +20,9 @@ I'm a PhD student in computer-supported collaborative learning at University of 
 Interested in helping foster a stronger community around scholarly uses for Markdown/other light-weight markup languages and Git/version control, map all the different tools and initiatives that exist today, and eliminate barriers to adoption. (I'm also in an academic field that is typically a lot less tech-savvy... none of the people in my school of education are using LaTeX, but many of the graduate students use things like Scrivener, and are used to editing wikis etc. They aren't tied into Word, but need something that let's the collaborate with their supervisor, and ideally doesn't require dropping into terminal).  
 
 [Blog](http://reganmian.net/blog)
+
+### Jess Hamrick (@jhamrick)
+
+I am a graduate student at UC Berkeley and have been using Markdown within the IPython Notebook to simultaneously write up the formal math and implement the corresponding code for my models. I really love this workflow, but I'd love to see (or learn about) slightly better integration between Markdown and LaTeX. I'd be interested in developing or contributing to a tool that would make it easier for people unfamiliar with LaTeX, for example, to format documents written in Markdown with an arbitrary LaTeX template provided by a conference/journal.
+
+[Blog](http://www.jesshamrick.com/)
