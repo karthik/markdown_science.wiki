@@ -2,6 +2,8 @@
 
 On June 8th, Martin Fenner and Stian Haklev are organizng a one day workshop at the Public Library of Science HQ in San Francisco.  Spots are limited so [register early](http://mdsci13.eventbrite.com/). 
 
+If you are attending, please list yourself on [[people-attending]] with a bit about yourself, and your ideas/wishes for the workshop.
+
 Some of the potential outcomes of the workshop include:
 
 * Notes from discussion about the suitability of Markdown for scientific authoring (different stages, disciplines, etc)
