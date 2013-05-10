@@ -4,14 +4,18 @@ If you attend the "Markdown for Science" workshop on June 8th, 2013, please add 
 * your experience/thoughts about using Markdown for authoring scientific content
 * what you expect out of the workshop
 
-### Martin Fenner (@mfenner)
+### Martin Fenner ([@mfenner](https://twitter.com/mfenner))
 I am a researcher turned software developer using markdown for technical documentation. I have written two blog posts about this topic ([here](http://blogs.plos.org/mfenner/2012/12/13/a-call-for-scholarly-markdown/) and [here](http://blogs.plos.org/mfenner/2012/12/18/additional-markdown-we-need-in-scholarly-texts/)), and have a lot of questions and ideas.
 
 The workshop hopefully helps to build the "Markdown for Science" community with people meeting each other in person and exchanging ideas. It would also be great if one outcome of the workshop would be to pick one of the existing markdown flavors, or to develop a new scholarly markdown flavor. This would make it much easier to develop tools and workflows. 
 
+=======
+
 ### Karthik Ram ([@_inundata](https://github.com/karthikram/git_intro))
 
 I am a postdoc at UC Berkeley with a strong interest in developing open tools for open science. I've blogged [extensively](http://inundata.org/category/markdown/) about Markdown and particularly about how it can [revolutionize scholarly communication](revolutionize scholarly communication), enable researchers like me to move away from [slow proprietary software](http://inundata.org/2012/12/04/how-to-ditch-word/). I also write all of my [research papers](https://github.com/karthikram/smb_git), [talks](https://github.com/karthikram/git_intro), handouts, and blog posts in Markdown (with the help of Pandoc and Jekyll).
+
+=======
 
 ### Stian Haklev (@houshuang)
 
@@ -28,4 +32,3 @@ Interested in helping foster a stronger community around scholarly uses for Mark
 I am a graduate student at UC Berkeley and have been using Markdown within the IPython Notebook to simultaneously write up the formal math and implement the corresponding code for my models. I really love this workflow, but I'd love to see (or learn about) slightly better integration between Markdown and LaTeX. I'd be interested in developing or contributing to a tool that would make it easier for people unfamiliar with LaTeX, for example, to format documents written in Markdown with an arbitrary LaTeX template provided by a conference/journal.
 
 [Blog](http://www.jesshamrick.com/)
-
