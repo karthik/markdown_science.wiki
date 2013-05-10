@@ -13,3 +13,8 @@ The workshop hopefully helps to build the "Markdown for Science" community with 
 
 I am a postdoc at UC Berkeley with a strong interest in developing open tools for open science. <more details here shortly>
 
+### Stian Haklev (@houshuang)
+
+I'm a PhD student in computer-supported collaborative learning at University of Toronto, been involved in Open Access and Open Educational Resources for many years. Very interested in scholarly publishing, and better tools/workflows for scientists. Developed the very hacky ["Researchr"](http://reganmian.net/wiki/researchr:start) open academic workflow. Recipient of Force11 1k grant, and co-organizer of this workshop. 
+
+Interested in helping foster a stronger community around scholarly uses for Markdown/other light-weight markup languages and Git/version control, map all the different tools and initiatives that exist today, and eliminate barriers to adoption. (I'm also in an academic field that is typically a lot less tech-savvy... none of the people in my school of education are using LaTeX, but many of the graduate students use things like Scrivener, and are used to editing wikis etc. They aren't tied into Word, but need something that let's the collaborate with their supervisor, and ideally doesn't require dropping into terminal).  
