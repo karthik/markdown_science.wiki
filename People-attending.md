@@ -11,7 +11,7 @@ The workshop hopefully helps to build the "Markdown for Science" community with 
 
 ### Karthik Ram ([@_inundata](https://github.com/karthikram/git_intro))
 
-I am a postdoc at UC Berkeley with a strong interest in developing open tools for open science. I've blogged [extensively](http://inundata.org/category/markdown/) about Markdown and particularly about how it can [revolutionize scholarly communication](revolutionize scholarly communication), enable researchers like me to move away from [slow proporietary software](http://inundata.org/2012/12/04/how-to-ditch-word/). I also write all of my [research papers](https://github.com/karthikram/smb_git), [talks](https://github.com/karthikram/git_intro), handouts, and blog posts in Markdown (with the help of Pandoc and Jekyll).
+I am a postdoc at UC Berkeley with a strong interest in developing open tools for open science. I've blogged [extensively](http://inundata.org/category/markdown/) about Markdown and particularly about how it can [revolutionize scholarly communication](revolutionize scholarly communication), enable researchers like me to move away from [slow proprietary software](http://inundata.org/2012/12/04/how-to-ditch-word/). I also write all of my [research papers](https://github.com/karthikram/smb_git), [talks](https://github.com/karthikram/git_intro), handouts, and blog posts in Markdown (with the help of Pandoc and Jekyll).
 
 ### Stian Haklev (@houshuang)
 
