@@ -39,6 +39,6 @@ I am a graduate student at UC Berkeley and have been using Markdown within the I
 
 ========
 
-### M. Jackson Wilkinson (@mjacksonw)
+### M. Jackson Wilkinson ([@mjacksonw](http://twitter.com/mjacksonw/))
 
 I'm primarily a product designer/user experience fella' (and a developer too), founder of [MDaybook](http://mdaybook.com) and [Kinsights](http://kinsights.com), both of which use Markdown as primary input mechanisms, the former of which handles a lot of scholarly-style content. I'm a big believer in the promise of Markdown, but think it has a ways to go to really satisfy the scholarly use case. I'm interested in helping ensure that scholarly extensions maintain the simplicity and usability that's drawn us all to Markdown in the first place.
