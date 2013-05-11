@@ -15,7 +15,7 @@ The workshop hopefully helps to build the "Markdown for Science" community with 
 
 I am a postdoc at UC Berkeley with a strong interest in developing open tools for open science. I've blogged [extensively](http://inundata.org/category/markdown/) about Markdown and particularly about how it can [revolutionize scholarly communication](revolutionize scholarly communication), enable researchers like me to move away from [slow proprietary software](http://inundata.org/2012/12/04/how-to-ditch-word/). I also write all of my [research papers](https://github.com/karthikram/smb_git), [talks](https://github.com/karthikram/git_intro), handouts, and blog posts in Markdown (with the help of Pandoc and Jekyll).
 
-I think Markdown can have a huge impact on scholarly communication between it provides that sweet spot between `LaTeX` and using Microsoft Word and has a non-existent learning curve. Markdown files are easy to version control and together become really powerful. 
+My goal for this workshop is to consolidate best practices for schoarly Markdown.
 
 [blog](http://inundata.org) | [work](http://nature.berkeley.edu/~kram)  | [rOpenSci](http://ropensci.org)  
 
