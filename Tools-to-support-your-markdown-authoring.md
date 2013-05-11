@@ -23,6 +23,10 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### ReText
 [ReText](http://sourceforge.net/p/retext/home/ReText/) is an open-source, platform-independent editor for both Markdown and reStructuredText.
 
+### Qute
+
+[Qute](https://github.com/fbreuer/qute), is an open source, platform-independent editor for Markdown with MathJax-integrated live-preview.
+
 ## Web-based applications
 
 ### Draft
