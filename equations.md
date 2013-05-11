@@ -36,12 +36,3 @@ In the conversion process from markdown to other formats, the following options 
   * Some parsers like pandoc have added extensions which identify math delimiters (usually `$`) and treat the content between delimiters as verbatim text -- leaving the correct rendering to other tools such as MathJax.
 * converting equations to MathML
 * converting equations to images
-
-Comment: the two 
-
-## 
-
-
-
-[Mathjax](http://www.mathjax.org) is an open source javascript library for rendering mathematics on the web. It
-
