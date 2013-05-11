@@ -36,3 +36,9 @@ Interested in helping foster a stronger community around scholarly uses for Mark
 I am a graduate student at UC Berkeley and have been using Markdown within the IPython Notebook to simultaneously write up the formal math and implement the corresponding code for my models. I really love this workflow, but I'd love to see (or learn about) slightly better integration between Markdown and LaTeX. I'd be interested in developing or contributing to a tool that would make it easier for people unfamiliar with LaTeX, for example, to format documents written in Markdown with an arbitrary LaTeX template provided by a conference/journal.
 
 [Blog](http://www.jesshamrick.com/)
+
+========
+
+### M. Jackson Wilkinson (@mjacksonw)
+
+I'm primarily a product designer/user experience fella' (and a developer too), founder of [MDaybook](http://mdaybook.com) and [Kinsights](http://kinsights.com), both of which use Markdown as primary input mechanisms, the former of which handles a lot of scholarly-style content. I'm a big believer in the promise of Markdown, but think it has a ways to go to really satisfy the scholarly use case. I'm interested in helping ensure that scholarly extensions maintain the simplicity and usability that's drawn us all to Markdown in the first place.
