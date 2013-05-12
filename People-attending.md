@@ -47,4 +47,4 @@ I'm primarily a product designer/user experience fella' (and a developer too), f
 
 ### Puneet Kishor
 
-Science guy at [Creative Commons](http://creativecommons.org). Customized portions of Gruber's [original `markdown.pl`](http://daringfireball.net/projects/markdown/) to power [punkish.org](http://punkish.org) with adaptations modeled after [Fletcher Penney's mmd](http://fletcherpenney.net/multimarkdown/).
+Science guy at [Creative Commons](http://creativecommons.org). Customized portions of Gruber's [original `markdown.pl`](http://daringfireball.net/projects/markdown/) power [punkish.org](http://punkish.org) with adaptations modeled after [Fletcher Penney's mmd](http://fletcherpenney.net/multimarkdown/).
