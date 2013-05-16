@@ -48,3 +48,12 @@ I'm primarily a product designer/user experience fella' (and a developer too), f
 ### Puneet Kishor
 
 Science guy at [Creative Commons](http://creativecommons.org). Customized portions of Gruber's [original `markdown.pl`](http://daringfireball.net/projects/markdown/) power [punkish.org](http://punkish.org) with adaptations modeled after [Fletcher Penney's mmd](http://fletcherpenney.net/multimarkdown/).
+
+========
+
+### Greg Jordan ([@gjuggler](https://twitter.com/gjuggler))
+I'm a former researcher in comparative genomics, now a software developer for Paperpile (a web-based reference manager). I haven't used markdown extensively before, but we have thought lots about the future of scientific writing and how simple standards could help push things forward. I'll bring the perspective of a potential adopter who would use this to build end-user writing tools. Furthermore, I'll advocate for some amount of machine-readability, which may require a delicate balance to jive with the simplicity / flexibility for which markdown is known.
+
+[Github](http://github.com/gjuggler) | [Paperpile](http://paperpile.com/welcome)
+
+========
