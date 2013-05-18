@@ -57,3 +57,10 @@ I'm a former researcher in comparative genomics, now a software developer for Pa
 [Github](http://github.com/gjuggler) | [Paperpile](http://paperpile.com/welcome)
 
 ========
+
+## People not attending
+
+### Jakob Voß ([@nichtich](https://twitter.com/nichtich))
+I'm a library and information scientists and developer at the common library network (GBV) in Göttingen, Germany (that's why I cannot physically attend the workshop). After heavily using MediaWiki for a decade, I started more and more using Markdown syntax and I closely followed the development of Pandoc. To facilitate the creation of papers, slides, and specifications in Markdown, I created a toolkit for [Automatic document generation](https://github.com/karthikram/markdown_science/wiki/Automatic-document-generation). See [makedoc](https://github.com/jakobib/makedoc) and [makespec](http://jakobib.github.io/makespec/) - right now makespec is more elaborated and makedoc is primarily used to create slides. I would like to see more use of (Pandoc) Makdoc for documents also because it facilitates versioning and transparency.
+
+[Github](http://github.com/nichtich) 
