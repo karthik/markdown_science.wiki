@@ -56,10 +56,10 @@ I'm a former researcher in comparative genomics, now a software developer for Pa
 
 [Github](http://github.com/gjuggler) | [Paperpile](http://paperpile.com/welcome)
 
+========
+
 ### Kaveh Bazargan ([@kaveh1000](https://twitter.com/kaveh1000))
 I run [River Valley Technologies](http://river-valley.com/), a composition business based in UK and India. We use TeX/LaTeX as our pagination engine. (I have used TeX since it first appeared.) I am aware that not everyone is going to use LaTeX, so we need a simple mark-up that helps the non-TeX user. MarkDown seems a good possibility.
-
-========
 
 [Blog](http://bazargan.org/) | [LinkedIn](http://www.linkedin.com/profile/view?id=12905637&goback=%2Enmp_*1_*1_*1_*1_*1_*1_*1_*1_*1_*1&trk=spm_pic)
 
