@@ -31,6 +31,24 @@ Interested in helping foster a stronger community around scholarly uses for Mark
 
 =======
 
+### Sebastien Pacteau
+
+I'm a PhD student in geophysics at [SLIM](https://www.slim.eos.ubc.ca), at the University of British Columbia.
+
+Our laboratory recently began to investigate how one could directly use Markdown for writing documents typically written in Latex. Our main motivations are:
+
+\- to have an easier and clearer way to edit documents;
+
+\- to be able to convert to different formats;
+
+\- to use Markdown as a tool for more reproducible research.
+
+We have run a few tests to see to what extent can Markdown preserve basic functionalities available in other writing languages, as referencing, writing formulas, making bibliographies… We also have done tests on converting Markdown documents to .html, .tex or .docx, notably using Pandoc.
+
+We tried to find ways to cope with Markdown missing functionalities (using Pandoc options and General Purpose Preprocessors). However, we would like to avoid having to use too many personalized add-ons to interpret Markdown language and we would appreciate having some guidelines about a more standardized way to use/extend this tool.
+
+=======
+
 ### Jess Hamrick (@jhamrick)
 
 I am a graduate student at UC Berkeley and have been using Markdown within the IPython Notebook to simultaneously write up the formal math and implement the corresponding code for my models. I really love this workflow, but I'd love to see (or learn about) slightly better integration between Markdown and LaTeX. I'd be interested in developing or contributing to a tool that would make it easier for people unfamiliar with LaTeX, for example, to format documents written in Markdown with an arbitrary LaTeX template provided by a conference/journal.
