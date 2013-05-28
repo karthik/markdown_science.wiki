@@ -64,4 +64,16 @@ Code block:
 
 ```
 
+Subscript (Pandoc only)
+
+```
+R~0~
+```
+
+Superscript (Pandoc only)
+
+```
+x^2^
+```
+
 That's most of the formatting you'll need to get by. I'll get into citation and table formatting on a separate page.
