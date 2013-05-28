@@ -31,6 +31,24 @@ Interested in helping foster a stronger community around scholarly uses for Mark
 
 =======
 
+### Sebastien Pacteau
+
+I'm a PhD student in geophysics at [SLIM](https://www.slim.eos.ubc.ca), at the University of British Columbia.
+
+Our laboratory recently began to investigate how one could directly use Markdown for writing documents typically written in Latex. Our main motivations are:
+
+\- to have an easier and clearer way to edit documents;
+
+\- to be able to convert to different formats;
+
+\- to use Markdown as a tool for more reproducible research.
+
+We have run a few tests to see to what extent can Markdown preserve basic functionalities available in other writing languages, as referencing, writing formulas, making bibliographies… We also have done tests on converting Markdown documents to .html, .tex or .docx, notably using Pandoc.
+
+We tried to find ways to cope with Markdown missing functionalities (using Pandoc options and General Purpose Preprocessors). However, we would like to avoid having to use too many personalized add-ons to interpret Markdown language and we would appreciate having some guidelines about a more standardized way to use/extend this tool.
+
+=======
+
 ### Jess Hamrick (@jhamrick)
 
 I am a graduate student at UC Berkeley and have been using Markdown within the IPython Notebook to simultaneously write up the formal math and implement the corresponding code for my models. I really love this workflow, but I'd love to see (or learn about) slightly better integration between Markdown and LaTeX. I'd be interested in developing or contributing to a tool that would make it easier for people unfamiliar with LaTeX, for example, to format documents written in Markdown with an arbitrary LaTeX template provided by a conference/journal.
@@ -48,3 +66,26 @@ I'm primarily a product designer/user experience fella' (and a developer too), f
 ### Puneet Kishor
 
 Science guy at [Creative Commons](http://creativecommons.org). Customized portions of Gruber's [original `markdown.pl`](http://daringfireball.net/projects/markdown/) power [punkish.org](http://punkish.org) with adaptations modeled after [Fletcher Penney's mmd](http://fletcherpenney.net/multimarkdown/).
+
+========
+
+### Greg Jordan ([@gjuggler](https://twitter.com/gjuggler))
+I'm a former researcher in comparative genomics, now a software developer for Paperpile (a web-based reference manager). I haven't used markdown extensively before, but we have thought lots about the future of scientific writing and how simple standards could help push things forward. I'll bring the perspective of a potential adopter who would use this to build end-user writing tools. Furthermore, I'll advocate for some amount of machine-readability, which may require a delicate balance to jive with the simplicity / flexibility for which markdown is known.
+
+[Github](http://github.com/gjuggler) | [Paperpile](http://paperpile.com/welcome)
+
+========
+
+### Kaveh Bazargan ([@kaveh1000](https://twitter.com/kaveh1000))
+I run [River Valley Technologies](http://river-valley.com/), a composition business based in UK and India. We use TeX/LaTeX as our pagination engine. (I have used TeX since it first appeared.) I am aware that not everyone is going to use LaTeX, so we need a simple mark-up that helps the non-TeX user. MarkDown seems a good possibility.
+
+[Blog](http://bazargan.org/) | [LinkedIn](http://www.linkedin.com/profile/view?id=12905637&goback=%2Enmp_*1_*1_*1_*1_*1_*1_*1_*1_*1_*1&trk=spm_pic)
+
+========
+
+## People not attending
+
+### Jakob Voß ([@nichtich](https://twitter.com/nichtich))
+I'm a library and information scientists and developer at the common library network (GBV) in Göttingen, Germany (that's why I cannot physically attend the workshop). After heavily using MediaWiki for a decade, I started more and more using Markdown syntax and I closely followed the development of Pandoc. To facilitate the creation of papers, slides, and specifications in Markdown, I created a toolkit for [Automatic document generation](https://github.com/karthikram/markdown_science/wiki/Automatic-document-generation). See [makedoc](https://github.com/jakobib/makedoc) and [makespec](http://jakobib.github.io/makespec/) - right now makespec is more elaborated and makedoc is primarily used to create slides. I would like to see more use of (Pandoc) Makdoc for documents also because it facilitates versioning and transparency.
+
+[Github](http://github.com/nichtich) 
