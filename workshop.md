@@ -22,6 +22,12 @@ Use case is adding <span class="highlight"> or <span class="comment"> inside an 
 
 from [@swcarpentry](https://twitter.com/swcarpentry/status/332215002675150850)
 
+## Ideas via email
+
+**Paul Groth**: One thing to say is that I like how authorea.com lets you mix and match markdown with latex. So a couple things to think about:
+* how do I transition from markdown to latex (do I want to?)
+* how do you deal with style files?
+
 The event is supported by a 1K Force11 Challenge prize.  
 
 Please contact the organizers[ @houshuang](https://twitter.com/@houshuang) and [@mfenner](https://twitter.com/@mfenner) if you want to give a presentation or demo.
