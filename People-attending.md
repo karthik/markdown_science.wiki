@@ -83,6 +83,11 @@ I run [River Valley Technologies](http://river-valley.com/), a composition busin
 
 ========
 
+### Jonathan Frederic ([jdfreder](https://github.com/jdfreder))
+*TODO: fill in*
+
+========
+
 ## People not attending
 
 ### Jakob Voß ([@nichtich](https://twitter.com/nichtich))
