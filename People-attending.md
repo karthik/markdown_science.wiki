@@ -83,8 +83,10 @@ I run [River Valley Technologies](http://river-valley.com/), a composition busin
 
 ========
 
-### Jonathan Frederic ([jdfreder](https://github.com/jdfreder))
-*TODO: fill in*
+### Jonathan Frederic ([@GooseJon](https://twitter.com/GooseJon))
+I'm an IPython core developer.  IPython provides a rich architecture for interactive scientific computing. My area of focus is NBConvert, a utility that converts IPython Notebook files to and from HTML, Sphinx Latex, RST, Reveal, etc.  The IPython Notebook relies on Markdown for text formatting.  The whole team and I have had to work with Markdown.  We've extended Markdown by adding some features that don't exist.  We try to follow GitHub's Markdown flavor where possible.  My hope for this workshop is that we can come to agreement on a standard Markdown notation for these types of extensions..
+
+[Github](https://github.com/jdfreder) | [Website](http://bitplexity.com/)
 
 ========
 
