@@ -90,6 +90,13 @@ I'm an IPython core developer.  IPython provides a rich architecture for interac
 
 ========
 
+### Zach Sailer ([@Zrsailer](https://twitter.com/zrsailer))
+I’m a PhD student in physical chemistry at the University of Oregon (starting this Fall) and an IPython core developer. [IPython](http://ipython.org/) currently uses Markdown for text formatting in its HTML notebook. An attractive application of these notebooks is their ability to promote reproducible science and research. Users can write code to analyze and plot data, while annotating and explaining their work in Markdown cells between blocks of code. We would like to see Markdown cover more ground in presenting scientific content. Ideally, Markdown would relieve us from using Latex in the notebook and easily display equations, tables, bibliographies, and figures. 
+
+[Github](https://github.com/Zsailer)
+
+========
+
 ## People not attending
 
 ### Jakob Voß ([@nichtich](https://twitter.com/nichtich))
