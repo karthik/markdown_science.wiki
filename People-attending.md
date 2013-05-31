@@ -47,6 +47,8 @@ We have run a few tests to see to what extent can Markdown preserve basic functi
 
 We tried to find ways to cope with Markdown missing functionalities (using Pandoc options and General Purpose Preprocessors). However, we would like to avoid having to use too many personalized add-ons to interpret Markdown language and we would appreciate having some guidelines about a more standardized way to use/extend this tool.
 
+[Blog](https://slimgroup.eos.ubc.ca/users/spacteau/weblog/975d7/Markdown.html)
+
 =======
 
 ### Jess Hamrick (@jhamrick)
