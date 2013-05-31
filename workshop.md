@@ -36,7 +36,7 @@ Please contact the organizers[ @houshuang](https://twitter.com/@houshuang) and [
 ## Standard additional markup
  
 It would be good to have some discussion on additional markup that might be needed for science.
-For example, I use [cite]http://news.bbc.co.uk[/cite] or [author]Phillip Lord[/author] to define
+For example, I use [cite]doi://10.1000/1.1.1.1[/cite] or [author]Phillip Lord[/author] to define
 the author, within my wordpress plugins.
 
 It would be nice to have some commonality both in the syntax (for example, "shortcodes" as I have used here) and the vocabulary. Ideally, something that will work in Markdown, but also non-markdown text syntaxes or even in word.
