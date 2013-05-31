@@ -31,3 +31,13 @@ from [@swcarpentry](https://twitter.com/swcarpentry/status/332215002675150850)
 The event is supported by a 1K Force11 Challenge prize.  
 
 Please contact the organizers[ @houshuang](https://twitter.com/@houshuang) and [@mfenner](https://twitter.com/@mfenner) if you want to give a presentation or demo.
+
+
+## Standard additional markup
+ 
+It would be good to have some discussion on additional markup that might be needed for science.
+For example, I use [cite]http://news.bbc.co.uk[/cite] or [author]Phillip Lord[/author] to define
+the author, within my wordpress plugins.
+
+It would be nice to have some commonality both in the syntax (for example, "shortcodes" as I have used here) and the vocabulary. Ideally, something that will work in Markdown, but also non-markdown text syntaxes or even in word.
+
