@@ -99,6 +99,13 @@ I’m a PhD student in physical chemistry at the University of Oregon (starting 
 
 ========
 
+### Molly Sharp ([@sharp_molly](https://twitter.com/sharp_molly))
+I'm a new product manager at PLOS, with a focus on improving our content management systems. Before that, I worked in book publishing since the mid-90's, managing production systems and workflows. I was an early adopter of an XML workflow, for a tech publisher back in '99. These days I'm thinking XML-first workflow is overkill for most types of publishing. I am leaning towards an HTML-first workflow myself because I think the industry will be developing fantastically easy-to-use, Word-like editors for browsers with commenting and all the other features that tie authors to Word (whether they like it or not). But I want to learn more about Markdown. While I like the benefits (lightweight structure separated from formatting), I've had bad experiences actually getting authors to work with it, so I'd like to learn your ideas about how to get over that hurdle. And I'm new to scholarly publishing, so you all will be helping me by putting these particular challenges on my radar. 
+
+[LinkedIn](http://www.linkedin.com/in/mollysharp/)
+
+========
+
 ## People not attending
 
 ### Jakob Voß ([@nichtich](https://twitter.com/nichtich))
