@@ -33,11 +33,24 @@ The event is supported by a 1K Force11 Challenge prize.
 Please contact the organizers[ @houshuang](https://twitter.com/@houshuang) and [@mfenner](https://twitter.com/@mfenner) if you want to give a presentation or demo.
 
 
-## Standard additional markup
+## Standard additional markup  
+*Philip Lord*
  
 It would be good to have some discussion on additional markup that might be needed for science.
 For example, I use [cite]doi://10.1000/1.1.1.1[/cite] or [author]Phillip Lord[/author] to define
 the author, within my wordpress plugins.
 
 It would be nice to have some commonality both in the syntax (for example, "shortcodes" as I have used here) and the vocabulary. Ideally, something that will work in Markdown, but also non-markdown text syntaxes or even in word.
+
+
+# The sweet spot for markdown in scholarly communication   
+*Karthik Ram*
+
+Markdown's greatest appeal is its simplicity. Adding features to support more complex use cases could be very counterproductive and we would worse off than just using `LaTeX`. So what are some of the key features we would need to implement to make markdown a standard tool for scholarly communication? Might be worth spending some time generating such a list and possibly build some prototypes time permitting.
+
+
+# 31 flavors is great for ice cream but not markdown  
+*Karthik Ram*
+
+There are many flavors of markdown at this time. Creating yet another one does not really help. Could we look through existing implementations and identify key features that facilitate scholarly use? For e.g. GitHub has its own non-standard flavor but some of their features are perfect for use in peer-review. Could we combine useful features into a scholarly markdown flavor (ok 32 is not so bad because this one is going to be the best).
 
