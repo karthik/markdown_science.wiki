@@ -28,9 +28,6 @@ from [@swcarpentry](https://twitter.com/swcarpentry/status/332215002675150850)
 * how do I transition from markdown to latex (do I want to?)
 * how do you deal with style files?
 
-The event is supported by a 1K Force11 Challenge prize.  
-
-Please contact the organizers[ @houshuang](https://twitter.com/@houshuang) and [@mfenner](https://twitter.com/@mfenner) if you want to give a presentation or demo.
 
 
 ## Standard additional markup  
@@ -53,4 +50,10 @@ Markdown's greatest appeal is its simplicity. Adding features to support more co
 *Karthik Ram*
 
 There are many flavors of markdown at this time. Creating yet another one does not really help. Could we look through existing implementations and identify key features that facilitate scholarly use? For e.g. GitHub has its own non-standard flavor but some of their features are perfect for use in peer-review. Could we combine useful features into a scholarly markdown flavor (ok 32 is not so bad because this one is going to be the best).
+
+
+---
+The event is supported by a 1K Force11 Challenge prize.  
+
+Please contact the organizers[ @houshuang](https://twitter.com/@houshuang) and [@mfenner](https://twitter.com/@mfenner) if you want to give a presentation or demo.
 
