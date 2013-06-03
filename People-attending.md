@@ -106,6 +106,16 @@ I'm a new product manager at PLOS, with a focus on improving our content managem
 
 ========
 
+### Mitar Milutinovic ([@mitar_m](https://twitter.com/mitar_m))
+
+I am a PhD student at UC Berkeley where I work on improving the ways we collaborate. Together with others at [The Open Access Initiative at Berkeley](http://oa.berkeley.edu/) we are developing [PeerLibrary](https://github.com/peerlibrary/peerlibrary), a web platform for collaboratively discussing and note taking around open access literature.
+
+I am attending to the event to argue **against** using Markdown for scientific purposes. HTML/XML with semantic tags provides not just structure and machine-readability but possible ways to semantically tag the content. In 21st century there is really no reason anymore for anybody to write directly in a machine readable format but could use easy to use GUIs and leave GUIs to save content in the open machine readable format in the background. Mental gap between Markdown and HTML is much smaller than between GUI and Markdown. Requiring from people to learn a markup language is a big requirement. Why not just create a nice GUI meant for scientific content?
+
+[Github](https://github.com/mitar) | [Blog](http://mitar.tnode.com/)
+
+========
+
 ## People not attending
 
 ### Jakob Voß ([@nichtich](https://twitter.com/nichtich))
