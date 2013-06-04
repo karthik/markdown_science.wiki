@@ -54,6 +54,8 @@ There are many flavors of markdown at this time. Creating yet another one does n
 
 What will it take for a critical mass of researchers to use markdown for authoring? I think the biggest challenge is usability - most researchers aren't interested in learning a markup language. We therefore need nice WYSIWYG editors along the lines of Google Docs, that it is markdown (and git) underneath should matter only for the technical implementation and a small group of geeks. The other challenge is features, but here users may be much more forgiving.
 
+One possible outcome of the workshop for me is that we are better off using the existing tools from LaTeX to online editors working directly with HTML5, and that markdown doesn't really fill a need.
+
 ---
 The event is supported by a 1K Force11 Challenge prize.  
 
