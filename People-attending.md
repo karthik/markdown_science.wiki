@@ -115,6 +115,13 @@ I am attending the event to argue **against** using Markdown for scientific purp
 [Github](https://github.com/mitar) | [Blog](http://mitar.tnode.com/)
 
 ========
+### William Gunn ([@mrgunn](https://twitter.com/mrgunn))
+
+I am the Head of Academic Outreach at Mendeley and work in their altmetrics and reproducibility projects. I was an attendee at the first Beyond the PDF and am interested in scholarly markdown as a flexible and low entry barrier means to publishing on the web. I'm interested in learning about author and reader needs and best practices at this event.
+
+[About Me](http://synthesis.williamgunn.org/about/) | [My Work](http://mendeley.com/profiles/william-gunn)
+
+=======
 
 ## People not attending
 
