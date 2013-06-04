@@ -28,7 +28,10 @@ Use case is adding <span class="highlight"> or <span class="comment"> inside an 
 
 One thing to say is that I like how authorea.com lets you mix and match markdown with latex. So a couple things to think about:
 * how do I transition from markdown to latex (do I want to?)
+> Mix and match.  Write the easy stuff in Markdown and if you are used to writing tables in Latex then stick to Latex for tables. In the near future, on Authorea we could offer an automatic conversion between the two, so you could select a paragraph, click convert to markdown, and you are good to go. For the time being, you can write in Markdown and then convert the entire document to Latex, for example. Although this is still rough around the edges, it is a step in the right direction. Overall, we prefer to impose limitations on what users can do so that we can guarantee them a minimum level of conversion between MD and LaTex. In other words, if we start supporting crazy complicated tables with mini pages, multicolumn, and other (unnecessary imho) Latex environments, we will make it hard/impossible for that content to be displayed in HTML5 and then converted to MD. But, if users write more regular, simpler tables, conversion between the two (or 2+) formats can be guaranteed. So, imposing limitations is the key, we think. FYI we use Pandoc to convert between formats. - Response from Alberto and Nate, creators of Authorea.
+
 * how do you deal with style files?
+> When exporting to pdf we convert markdown to latex and the style file is handled naturally.  Online we have our own look.  If we wanted to offer authorea as a platform for journals (create->publish under a different name, ie not authorea but journal x), we could also allow custom css files. - Response from Alberto and Nate.
 
 ## Standard additional markup  
 *Philip Lord*
@@ -39,6 +42,8 @@ the author, within my wordpress plugins.
 
 It would be nice to have some commonality both in the syntax (for example, "shortcodes" as I have used here) and the vocabulary. Ideally, something that will work in Markdown, but also non-markdown text syntaxes or even in word.
 
+> In Authorea we support citations, references, labels, and other Latex-native features in Markdown. We are still not sure which way scientists want to go. At the moment, if you are writing a Markdown doc you still cite using \cite{xxx}. Maybe sticking with the standard latex format is good enough for most of our users, maybe there would be a more concise syntax. We are not sure. - Response from Alberto and Nate
+
 ## The sweet spot for markdown in scholarly communication   
 *Karthik Ram*
 
@@ -48,6 +53,8 @@ Markdown's greatest appeal is its simplicity. Adding features to support more co
 *Karthik Ram*
 
 There are many flavors of markdown at this time. Creating yet another one does not really help. Could we look through existing implementations and identify key features that facilitate scholarly use? For e.g. GitHub has its own non-standard flavor but some of their features are perfect for use in peer-review. Could we combine useful features into a scholarly markdown flavor (ok 32 is not so bad because this one is going to be the best).
+
+> There is no flavor of markdown out there now that is fully sufficient for scholarly publication. At Authorea we use Github flavored MD with some ad-hoc extensions for references, labels etc. These are all plain Latex extensions (i.e., we allow some Latex in MD). By all means, extension of MD will be necessary for science articles. And some of the extensions for science will not be useful for other uses of MD, most likely.  - Response from Alberto and Nate.
 
 ## Challenges
 *Martin Fenner*
