@@ -49,6 +49,11 @@ Markdown's greatest appeal is its simplicity. Adding features to support more co
 
 There are many flavors of markdown at this time. Creating yet another one does not really help. Could we look through existing implementations and identify key features that facilitate scholarly use? For e.g. GitHub has its own non-standard flavor but some of their features are perfect for use in peer-review. Could we combine useful features into a scholarly markdown flavor (ok 32 is not so bad because this one is going to be the best).
 
+## Challenges
+*Martin Fenner*
+
+What will it take for a critical mass of researchers to use markdown for authoring? I think the biggest challenge is usability - most researchers aren't interested in learning a markup language. We therefore need nice WYSIWYG editors along the lines of Google Docs, that it is markdown (and git) underneath should matter only for the technical implementation and a small group of geeks. The other challenge is features, but here users may be much more forgiving.
+
 ---
 The event is supported by a 1K Force11 Challenge prize.  
 
