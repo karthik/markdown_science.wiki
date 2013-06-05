@@ -69,6 +69,11 @@ I'm primarily a product designer/user experience fella' (and a developer too), f
 
 Science guy at [Creative Commons](http://creativecommons.org). Customized portions of Gruber's [original `markdown.pl`](http://daringfireball.net/projects/markdown/) power [punkish.org](http://punkish.org) with adaptations modeled after [Fletcher Penney's mmd](http://fletcherpenney.net/multimarkdown/).
 
+Let's talk about [stackedit](http://benweet.github.io/stackedit/) that brings roundtrip markdown to Dropbox and Google Docs. Also, citations (perhaps hooks into repo managers such as Pages, BibTex, etc.), and offline editing.
+
+My attendance will be a bit abbreviated because of the concurrent [State of the Map](http://stateofthemap.us), but am looking forward to the meeting.
+
+
 ========
 
 ### Greg Jordan ([@gjuggler](https://twitter.com/gjuggler))
