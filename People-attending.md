@@ -71,6 +71,8 @@ Science guy at [Creative Commons](http://creativecommons.org). Customized portio
 
 Let's talk about [stackedit](http://benweet.github.io/stackedit/) that brings roundtrip markdown to Dropbox and Google Docs. Also, citations (perhaps hooks into repo managers such as Pages, BibTex, etc.), and offline editing.
 
+There is also [Draft](https://draftin.com) that purportedly does version control.
+
 My attendance will be a bit abbreviated because of the concurrent [State of the Map](http://stateofthemap.us), but am looking forward to the meeting.
 
 
