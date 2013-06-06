@@ -4,6 +4,10 @@ Please contact one of the organizers if you want to give a lightning talk. You h
 
 ## IPython
 
+Quick topic outline
 - IPython Notebook
+     - Live Markdown
 - NbViewer
+     - Gist Support
 - NbConvert
+     - Ability to export Markdown to Sphinx documents, Reveal, etc...
