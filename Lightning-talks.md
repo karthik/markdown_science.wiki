@@ -2,4 +2,8 @@ Please contact one of the organizers if you want to give a lightning talk. You h
 
 ## dexy
 
-## iPython
+## IPython
+
+- IPython Notebook
+- NbViewer
+- NbConvert
