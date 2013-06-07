@@ -27,7 +27,11 @@
 
 ----
 
+## [Wish List](https://github.com/karthikram/markdown_science/wiki/wish list)
 * [Wish list](https://github.com/karthikram/markdown_science/wiki/wish list)
+
+----
+
 * [Real world examples](https://github.com/karthikram/markdown_science/wiki/papers_in_md)  
 * [Additional resources](https://github.com/karthikram/markdown_science/wiki/resources)
 
