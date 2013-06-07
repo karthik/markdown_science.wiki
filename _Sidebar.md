@@ -53,4 +53,4 @@
 
 ----
 
-- [Contributers](https://github.com/karthikram/markdown_science/wiki/Contributers)
+- [Contributors](https://github.com/karthikram/markdown_science/wiki/Contributers)
