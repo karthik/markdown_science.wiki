@@ -28,7 +28,16 @@
 ----
 
 ## [Wish List](https://github.com/karthikram/markdown_science/wiki/wish list)
-* [Wish list](https://github.com/karthikram/markdown_science/wiki/wish list)
+
+* [Cover Page](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
+* [Typography](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
+* [Tables](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
+* [Figures](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
+* [Citations and Links](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
+* [Math](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
+* [Comments](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
+* [Versions](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
+* [Line Numbers](https://github.com/karthikram/markdown_science/wiki/wish list#Cover Page)
 
 ----
 
