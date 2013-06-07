@@ -31,3 +31,7 @@ Complicated math is probably best done in a different authoring environment, but
 ## Comments
 
 Comments are important for multi-author documents and if reviewer feedback should be included. Comments should be linked to a particular part of a document to provide context, or attached at the end of a document for general comments. It would also be helpful to "comment out" parts of a document, e.g. to indicate parts that are incomplete and need more work. Revisions of a markdown document are best handled using a version control system such as git.
+
+## Versions
+
+## Line Numbers
