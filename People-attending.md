@@ -128,6 +128,15 @@ I am the Head of Academic Outreach at Mendeley and work in their altmetrics and 
 
 [About Me](http://synthesis.williamgunn.org/about/) | [My Work](http://mendeley.com/profiles/william-gunn)
 
+
+========
+### Felix Breuer ([@felixbreuer](https://twitter.com/felixbreuer))
+
+I am a postdoc in mathematics at San Francisco State University and author of a minimalist open source editor called [Qute](http://www.inkcode.net/qute) that supports Markdown syntax plus TeX formulas and features per-paragraph preview of the text. For the purposes of Qute, I'd like to see and contribute to the development of a standard Javascript library for processing Markdown that supports TeX formulas (e.g. via MathJax) and that can be used to typeset individual paragraphs of a larger document. On the whole, I do not see Markdown as the future scientific document format. Rather, I think the future lies with open, extensible document formats that can host text, code, and data side-by-side - in the spirit of IPython, Sage, or Substance.
+
+[Work](http://www.felixbreuer.net) | [Blog](http://blog.felixbreuer.net)
+
+
 =======
 
 ## People not attending
