@@ -33,7 +33,7 @@
 * [Typography](https://github.com/karthikram/markdown_science/wiki/wish list#typography)
 * [Tables](https://github.com/karthikram/markdown_science/wiki/wish list#tables)
 * [Figures](https://github.com/karthikram/markdown_science/wiki/wish list#figures)
-* [Citations and Links](https://github.com/karthikram/markdown_science/wiki/wish list#citations-and-links])
+* [Citations and Links](https://github.com/karthikram/markdown_science/wiki/wish list#citations-and-links)
 * [Math](https://github.com/karthikram/markdown_science/wiki/wish list#math)
 * [Comments](https://github.com/karthikram/markdown_science/wiki/wish list#comments)
 * [Versions](https://github.com/karthikram/markdown_science/wiki/wish list#versions)
