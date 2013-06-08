@@ -3,3 +3,4 @@ Breakout groups during the workshop
 * [extending Markdown](extending)
 * [[Editing-Tools]]
 * [Collaborative-Markdown](Collaborative-Markdown)
+* [[Math]]
