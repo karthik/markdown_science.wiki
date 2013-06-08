@@ -13,3 +13,6 @@
 * Figure metadata
 * Tables are messy
 * Math is not such an issue if you wrap LaTex or MathJax
+* Pandoc (command line tool to convert markdown to HTML, XML, PDF, etc.) could be hooked in for outputs and rendering 
+* It may need a local instance to solve the psychological security of writing locally vs. writing in the cloud
+** In this case the idea of packaging the paper's files comes into play (figures, etc.) using something like knitr
