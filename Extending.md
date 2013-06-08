@@ -1,6 +1,6 @@
 * IPython notebook: no way to reference variables from code in the text (i.e. embed their actual values)
   * dexy does something like this
-  * knitr (for R) does this
+  * `knitr` (for `R`) does this
   * probably can't extend to get this to work in a generic setting, but could define a generic syntax?
 
 * Templating
