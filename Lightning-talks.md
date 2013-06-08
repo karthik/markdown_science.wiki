@@ -4,8 +4,9 @@ Please contact one of the organizers if you want to give a lightning talk. You h
 - document-oriented 'make' tool
 - automate your whole project
 - (m)any programming languages
-- (m)any document formats
+- (m)any document formats (incl markdown)
 - code is code, data is data, prose is prose
+- customize w/ filters (scientific markdown?)
 - Website http://dexy.it
 - pip install dexy (python package)
 - open source (MIT)
