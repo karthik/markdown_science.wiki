@@ -14,3 +14,4 @@
 * Wish for comprehensive Javascript library for MD
 * Think about document type where MD shines
 * Work on making more reference managers support citekeys
+* Explore technical ramifications reference implementation, extending Pandoc, Python etc. Consider availability of citeproc implementation.
