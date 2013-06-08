@@ -1,8 +1,8 @@
 ## What WYSIWYG tools exist for markdown today? 
 * Editorially is a new product mainly for collaborative writing. Hides the markdown a little bit. You can enter it or use a toolbar.
-* Markdown Mail for iOS
+* MarkdownMail for iOS
 * Multimarkdown
-* WYM Editor
+* WYMeditor
 * MOU
 * Epic Editor (JavaScript oriented)
 * Markdown Pad (Windows)
@@ -29,3 +29,4 @@
 
 ## Bottom line: We have not solved this issue, but what we do know is: 
 * The more you move towards an editor that will hide the Markdown, the less it makes sense to use Markdown in the first place.
+* Ideally, for whatever format the industry adopts, it must be a simple thing, possible to pick up the basic functionality immediately and intuitively, and learn the advanced features over time.
