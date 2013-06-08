@@ -1,8 +1,8 @@
 Participants:
-Felix Breuer
-Jonathan Frederic
-Karthik Ram
-Ana Nelson
+- Felix Breuer
+- Jonathan Frederic
+- Karthik Ram
+- Ana Nelson
 
 How to include variables values directly in Markdown?
 
