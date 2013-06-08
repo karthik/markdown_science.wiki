@@ -17,6 +17,7 @@
 * It may need a local instance to solve the psychological security of writing locally vs. writing in the cloud
   * In this case the idea of packaging the paper's files comes into play (figures, etc.) the way something like knitr can do
 * Track changes and comments (a real solution, not what GitHub can offer). CriticMarkup does this but via markdown - it's not enough
+* http://blogs.plos.org/mfenner/2012/12/18/additional-markdown-we-need-in-scholarly-texts/
 
 ## The hundred-year view
 * Many science publishers archive XML for the long haul - how can markdown address this? Strictly by transforming to NLM at the end of authoring? 
