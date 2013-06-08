@@ -26,3 +26,5 @@
 * We believe that a strong percentage of smart authors will need to see a visual representation of their writing in order to be comfortable in an authoring environment, so yes.
 * But a good thing about markdown is that formatting is not at all a consideration.
 * One of the problems of a WYSIWYG editor is about copy/paste from Word. Either allow only plain text paste or you have to clean it up. WYSIHTML5 does a good job with copy/paste from Word. 
+
+> The more you use an editor to hide markdown, the less it makes sense to use Markdown in the first place.
