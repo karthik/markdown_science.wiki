@@ -1,3 +1,4 @@
 Breakout groups during the workshop
 * [citations](citations)
-* [extending](extending)
+* [extending](extending) Markdown
+* [[Editing-Tools]]
