@@ -13,6 +13,7 @@ Some of the potential outcomes of the workshop include:
 * [[Todo list from workshop]]
 * [[Signs that MD is successing]]
 * [[Barriers]]
+* [[What is Markdown]]
 * Notes from discussion about the suitability of Markdown for scientific authoring (different stages, disciplines, etc)
 * Comprehensive list of tools/initiatives
 * Notes from discussion about collaboration/synergy between tools
