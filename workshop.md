@@ -82,6 +82,16 @@ We first spoke about Markdown in general to try to have a better idea about it. 
 - provide a good HTML output;
 - be easy to read.
 
+### Initial list of questions/topics ###
+
+- Version control: e.g. `diff` function
+- how to facilitate "track changes" with MD — collaboration?
+- how does Markdown support collaboration?
+- everything with 3 settings: private, group, world
+- critic Markup for annotations, comments
+- comments (good for supervising/collaborative work)
+
+
 ### Main questions discussed
 
 **Which needs for Markdown support collaboration?**
