@@ -1,0 +1,9 @@
+Participants:
+Felix Breuer
+Jonathan Frederic
+Karthik Ram
+Ana Nelson
+
+How to include variables values directly in Markdown?
+
+Discussing how it's done in Dexy, Knitr.
