@@ -51,6 +51,7 @@
 * [People](https://github.com/karthikram/markdown_science/wiki/people-attending)
 * [Lightning Talks](https://github.com/karthikram/markdown_science/wiki/lightning-talks)
 * [Tools and Projects](https://github.com/karthikram/markdown_science/wiki/Tools-and-projects)
+* [Use cases, barriers to adoption](https://github.com/karthikram/markdown_science/wiki/Scenarios%2C-barriers-to-adoption%2C-needs)
 
 ----
 
