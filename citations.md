@@ -1,3 +1,15 @@
+Conclusions from citations breakout group at #mdsci13:
+
+Citations should be specified 
+
+We identified two use cases:
+* fragment of a scientific document
+* complete document, e.g. manuscript for paper
+
+Reference information should be stored in an external bibtex file, which could be referenced by a link or be in the same folder as the markdown file, specified in the metadata.
+
+Citation styles should be processed using Citeproc and the Citation Style Language. Citation style can optionally be specified in the metadata.
+
 # Citation Styles
 
 # How to cite documents
