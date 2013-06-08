@@ -5,7 +5,7 @@ On June 8th, Martin Fenner and Stian Haklev are organizing a one day workshop at
 If you are attending, please list yourself on [[people-attending]] with a bit about yourself, and your ideas/wishes for the workshop.
 
 Please add to these two pages:
-* [[Tools and projects]] (later we can clean this up and put some of it into [[Tools to support your markdown authoring]]
+* [[Tools and projects]] (later we can clean this up and put some of it into [[Tools to support your markdown authoring]])
 * [[Scenarios, barriers to adoption, needs]]
 
 Some of the potential outcomes of the workshop include:
