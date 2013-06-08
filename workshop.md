@@ -67,6 +67,9 @@ What will it take for a critical mass of researchers to use markdown for authori
 
 One possible outcome of the workshop for me is that we are better off using the existing tools from LaTeX to online editors working directly with HTML5, and that markdown doesn't really fill a need.
 
+## Workgroup: Editing Tools
+Our notes are [here](https://github.com/karthikram/markdown_science/wiki/Editing-Tools).
+
 ---
 The event is supported by a 1K Force11 Challenge prize.  
 
