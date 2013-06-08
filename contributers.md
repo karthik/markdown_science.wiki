@@ -6,3 +6,4 @@ _Please add yourself to this list if you've contributed content to this effort_
 * [Yoav Ram](http://yoavram.com/)
 * [Martin Fenner](http://blogs.plos.org/mfenner)
 * [Puneet Kishor](http://punkish.org)
+* [Jonathan Dugan](http://twitter.com/jmdugan)
