@@ -20,6 +20,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### MarkdownPad
 [MarkdownPad](http://markdownpad.com/) is a Markdown editor for Windows. Both a Free and a Pro version exist; the latter adds support for (amongst other things) GitHub Flavored Markdown and Markdown Extra (including Tables).
 
+### MultiMarkdown Composer
+[MultiMarkdown Composer](http://multimarkdown.com).
+
 ### ReText
 [ReText](http://sourceforge.net/p/retext/home/ReText/) is an open-source, platform-independent editor for both Markdown and reStructuredText.
 
