@@ -1,6 +1,6 @@
 Conclusions from citations breakout group at #mdsci13:
 
-Citations should be specified 
+Citations should be specified as citation keys (e.g. [@smith2010]. Pandoc and Multimarkdown both support human-readable formatting for this, but use different formatting.
 
 We identified two use cases:
 * fragment of a scientific document
