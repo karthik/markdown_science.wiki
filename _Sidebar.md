@@ -17,7 +17,7 @@
 ## Advanced formatting
 * [Managing styles](https://github.com/karthikram/markdown_science/wiki/styles) 
 * [Automating document generation](https://github.com/karthikram/markdown_science/wiki/Automatic-document-generation)
-
+* [Math](https://github.com/karthikram/markdown_science/wiki/Math)
 ----
 
 ## Examples
