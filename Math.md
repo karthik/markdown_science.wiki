@@ -30,7 +30,7 @@ The following are some recommendations for converting markdown including TeX for
 
 ### Future Steps
 
-Future goals of scholarly markdown are:
+Future goals of scholarly markdown regarding the support of formulas are:
 
 * to provide a small library that can recognize TeX formulas inside of markdown documents to ease composability of different tools,
 * to provide reference implementations of markdown processors that integrate well with available mathematical software.
