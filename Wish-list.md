@@ -26,7 +26,7 @@ Cross-links – i.e. links within a document – are important for scholarly tex
 
 ## Math
 
-Complicated math is probably best done in a different authoring environment, but simple formulas – both inline and as block elements – should be supported by scholarly markdown.
+Mathematical formulas are out of scope of the markdown syntax. However, there are a number of excellent tools available that make it possible to add support for mathematical formulas to markdown documents. Scholarly markdown should establish best practices and recommend tools for handling math formulas - both inline and as block elements.
 
 ## Comments
 
