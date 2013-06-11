@@ -1,5 +1,7 @@
 Markdown syntax is extremely simple and you can learn all you need to know within a few minutes.
 
+Also refer to this [excellent cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
 # Formatting headings
 
 ```
