@@ -4,7 +4,7 @@
 
 *This repo is now a collaborative effort*. *Please contribute and add yourself to our* *[list](https://github.com/karthikram/markdown_science/wiki/contributers)*. *- Karthik Ram*
 
-# June 8th, 2013, workshop  
+## June 8th, 2013, workshop  
 On June 8th, Martin Fenner and Stian Haklev held a one day workshop at the Public Library of Science HQ in San Francisco.  See also the [Eventbrite page for this event](http://mdsci13.eventbrite.com/). 
 
 [More details](https://github.com/karthikram/markdown_science/wiki/workshop)
