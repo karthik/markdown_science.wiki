@@ -6,6 +6,8 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 [Download and install pandoc](http://johnmacfarlane.net/pandoc/installing.html)
 
+[Demos / Examples](http://johnmacfarlane.net/pandoc/demos.html)
+
 ## Standalone applications
 
 ### Texts
