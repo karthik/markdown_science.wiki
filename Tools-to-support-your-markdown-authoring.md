@@ -42,3 +42,7 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ### Marked
 [Marked](http://markedapp.com) is a markdown previewer for OS X.
+
+### TextMate
+
+[TextMate](http://macromates.com) is a commercial text editor for OS/X, which includes a built-in Markdown previewer that can be invoked with a single keystroke.
