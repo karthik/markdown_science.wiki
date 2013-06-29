@@ -1,1 +1,1 @@
-This wiki has moved to [scholmd/scholmd/wiki].
+This wiki has moved to [scholmd/scholmd/wiki](scholmd/scholmd/wiki).
