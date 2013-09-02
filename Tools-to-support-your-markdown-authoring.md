@@ -10,6 +10,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ## Standalone applications
 
+### iA Writer
+[iA Writer](http://iawriter.com) a text editor for Mac, has, among others, formatted Word to Markdown and Markdown to Word conversion.
+
 ### Texts
 [Texts](http://www.texts.io) is rich editor for Markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub).
 
