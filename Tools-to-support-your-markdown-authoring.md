@@ -22,6 +22,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### Mou
 [Mou](http://mouapp.com) is a simple, free, and powerful Markdown editor/previewer for OS X.
 
+### Markdown Edit
+[Markdown Edit](http://mike-ward.net/markdownedit) is an Open Source Markdown editor for Windows with an emphasis on content and keyboard shortcuts. There is minimal window chrome and most functions are accessed through keyboard shortcuts. There is no main menu, status bar, tabbed windows or other distractions.
+
 ### MarkdownPad
 [MarkdownPad](http://markdownpad.com/) is a Markdown editor for Windows. Both a Free and a Pro version exist; the latter adds support for (amongst other things) GitHub Flavored Markdown and Markdown Extra (including Tables).
 
