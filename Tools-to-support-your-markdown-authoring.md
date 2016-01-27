@@ -64,3 +64,6 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### TextMate
 
 [TextMate](http://macromates.com) is a commercial text editor for OS/X, which includes a built-in Markdown previewer that can be invoked with a single keystroke.
+
+### McViewer
+[McViewer](https://github.com/thomasfuhringer/oxygen/tree/master/Static) is a simple viewer for Windows. Nothing to install, just one file.
