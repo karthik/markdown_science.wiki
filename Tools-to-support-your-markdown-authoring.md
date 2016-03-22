@@ -10,6 +10,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ## Standalone applications
 
+### MarkRight
+[MarkRight](https://github.com/dvcrn/markright) is a minimalistic, GitHub-flavoured, open source, and Electron-based editor for Mac, Windows and Linux. 
+
 ### iA Writer
 [iA Writer](http://iawriter.com) a text editor for Mac, has, among others, formatted Word to Markdown and Markdown to Word conversion.
 
