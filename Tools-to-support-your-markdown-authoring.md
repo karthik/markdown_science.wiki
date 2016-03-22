@@ -54,6 +54,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 [Tabs To Spaces Converter / Code block formatter] (http://tabstospaces.com) is an open source web tool that easily converts tabs to spaces or adds 4 spaces infront of every row to easily paste code from an IDE to markdown and have it formatted as a codeblock.
 
+### Markdown tables generator 
+[Tables generator](http://www.tablesgenerator.com/markdown_tables) allows you quick and easy generation of markdown formatted tables. Other formats such as `LaTex` are also supported.
+
 ### Draft
 [Draft](https://draftin.com) is a web-based markdown editor with cloud sync, image hosting and analytics.  
 [Markable](http://markable.in/) is another web-based markdown editor with export and integration options.
