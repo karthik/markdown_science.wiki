@@ -10,6 +10,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ## Standalone applications
 
+### Atom
+[Atom](https://atom.io) is "a hackable text editor for the 21st Century," with a vibrant community, built-in package manager, integrated Markdown previewer, and more. 
+
 ### MarkRight
 [MarkRight](https://github.com/dvcrn/markright) is a minimalistic, GitHub-flavoured, open source, and Electron-based editor for Mac, Windows and Linux. 
 
