@@ -48,6 +48,7 @@ If improvement is in the sense of adding more feature or enhancement then there 
 
 +	Please describe yourself in JSON format.
 __Answer
+```
 {
    "myself": {
       "personal": [
@@ -74,7 +75,7 @@ __Answer
       ]
    }
 }
-
+```
 +	What is the meaning of life?
 __Answer
 It depends how you think or take it, perception of life changes from person to person, and in my perception life is an existence or flow or movement which defines your growth backed by your activity. One can only exist if he or she has flow or movement in her/his life, even water can’t live without flow, water with flow is fresh otherwise it is dead water. A person without movement is also considered as dead.
