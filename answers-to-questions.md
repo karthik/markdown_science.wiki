@@ -2,7 +2,7 @@
 Please answer the following questions in a markdown file called answers to questions.md.
 +	How long did you spend on the coding test? What would you add to your solution if you spent more time on it? If you didn't spend much time on the coding test then use this as an opportunity to explain what you would add.
 
-__Answer
+_Answer
 
 I took around a week of time (an hour on daily basis), which is of course more time in term of day but not hours. Complete code could be developed in one working days.
 +	What was the most useful feature that was added to Java 8? Please include a snippet of code that shows how you've used it.
