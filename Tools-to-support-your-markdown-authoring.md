@@ -45,7 +45,7 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 [Qute](https://github.com/fbreuer/qute), is an open source, platform-independent editor for Markdown with MathJax-integrated live-preview.
 
 ### CuteMarkEd
-[CuteMarkEd](http://cloose.github.io/CuteMarkEd/), is a Qt-based, free and open source Markdown editor with live HTML preview, math expressions, code and markdown syntax highlighting. Builds are available for Windows and Fedora Linux.
+[CuteMarkEd](http://cloose.github.io/CuteMarkEd/), is a Qt-based, free and open source Markdown editor with live HTML preview, math expressions, code and markdown syntax highlighting. Builds are available for Windows and Fedora.
 
 
 ## Web-based applications
