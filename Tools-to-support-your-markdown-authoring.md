@@ -44,7 +44,7 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 [ReText](http://sourceforge.net/p/retext/home/ReText/) is an open-source, platform-independent editor for both Markdown and reStructuredText.
 
 ### uText
-[uText](https://www.atareao.es/apps/utext-un-editor-de-texto-markdown-para-ubuntu/) is an open-source Python/GTK3-based light markdown editor fo Linux; includes live preview (Ubuntu & Debian packages available). [link2](http://ubuntuhandbook.org/index.php/2015/08/utext-markdown-editor-ubuntu-15-04-14-04/), [Launchpad](https://launchpad.net/~atareao/+archive/ubuntu/utext), [Github](https://github.com/atareao/utext).
+[uText](https://www.atareao.es/apps/utext-un-editor-de-texto-markdown-para-ubuntu/) is an open-source Python/GTK3-based markdown editor fo Linux; includes live preview (Ubuntu & Debian packages available). [link2](http://ubuntuhandbook.org/index.php/2015/08/utext-markdown-editor-ubuntu-15-04-14-04/), [Launchpad](https://launchpad.net/~atareao/+archive/ubuntu/utext), [Github](https://github.com/atareao/utext).
 
 ### Qute
 [Qute](https://github.com/fbreuer/qute), is an open source, platform-independent Mozilla-Chromeless-based editor for Markdown with MathJax-integrated live-preview.
@@ -90,4 +90,4 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 [Markdown-editor](https://github.com/tam7t/markdown-editor) is a simple open-source Python/Qt-based editor/viewer for Linux; includes live preview.
 
 ### QOwnNotes
-[QOwnNotes](http://www.qownnotes.org) is an open-source Qt-based file notepad with markdown support and ownCloud integration for Linux, Windows, OS X; includes live preview.
+[QOwnNotes](http://www.qownnotes.org) is an open-source Qt-based file notepad with markdown support and ownCloud integration for Linux, Windows, OS X; includes live preview, autosaving.
