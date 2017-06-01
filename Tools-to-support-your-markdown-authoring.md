@@ -16,6 +16,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### MarkRight
 [MarkRight](https://github.com/dvcrn/markright) is a minimalistic, GitHub-flavoured, open source, and Electron-based editor for Mac, Windows and Linux. 
 
+### Typora
+[Typora](https://typora.io/) is a minimalistic Electron-based editor for Mac, Windows and Linux; includes live preview. 
+
 ### iA Writer
 [iA Writer](http://iawriter.com) a text editor for Mac, has, among others, formatted Word to Markdown and Markdown to Word conversion.
 
@@ -35,14 +38,17 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 [MarkdownPad](http://markdownpad.com/) is a Markdown editor for Windows. Both a Free and a Pro version exist; the latter adds support for (amongst other things) GitHub Flavored Markdown and Markdown Extra (including Tables).
 
 ### MultiMarkdown Composer
-"[MultiMarkdown Composer](http://multimarkdown.com) is a text editor for Mac that is designed from the ground up around the MultiMarkdown Syntax. It is designed to make writing in MultiMarkdown (or Markdown) even easier than it already is, with automatic syntax highlighting, built in previews, easy export to any format that is supported by MultiMarkdown, and more!" [http://multimarkdown.com].
+"[MultiMarkdown Composer](http://multimarkdown.com) is a text editor for Mac that is designed from the ground up around the MultiMarkdown Syntax. It is designed to make writing in MultiMarkdown (or Markdown) even easier than it already is, with automatic syntax highlighting, built in previews, easy export to any format that is supported by MultiMarkdown, and more!" http://multimarkdown.com.
 
 ### ReText
 [ReText](http://sourceforge.net/p/retext/home/ReText/) is an open-source, platform-independent editor for both Markdown and reStructuredText.
 
+### uText
+[uText](https://www.atareao.es/apps/utext-un-editor-de-texto-markdown-para-ubuntu/) is an open-source Python/GTK3-based light markdown editor fo Linux; includes live preview (Ubuntu & Debian packages available). [link2](http://ubuntuhandbook.org/index.php/2015/08/utext-markdown-editor-ubuntu-15-04-14-04/), [Launchpad](https://launchpad.net/~atareao/+archive/ubuntu/utext), [Github](https://github.com/atareao/utext).
+
 ### Qute
 
-[Qute](https://github.com/fbreuer/qute), is an open source, platform-independent editor for Markdown with MathJax-integrated live-preview.
+[Qute](https://github.com/fbreuer/qute), is an open source, platform-independent Mozilla-Chromeless-based editor for Markdown with MathJax-integrated live-preview.
 
 ### CuteMarkEd
 [CuteMarkEd](http://cloose.github.io/CuteMarkEd/), is a Qt-based, free and open source Markdown editor with live HTML preview, math expressions, code and markdown syntax highlighting. Builds are available for Windows and Fedora.
@@ -52,7 +58,7 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ### Code block helper
 
-[Tabs To Spaces Converter / Code block formatter] (http://tabstospaces.com) is an open source web tool that easily converts tabs to spaces or adds 4 spaces infront of every row to easily paste code from an IDE to markdown and have it formatted as a codeblock.
+[Tabs To Spaces Converter / Code block formatter](http://tabstospaces.com) is an open source web tool that easily converts tabs to spaces or adds 4 spaces infront of every row to easily paste code from an IDE to markdown and have it formatted as a codeblock.
 
 ### Dillinger.io
 
@@ -80,3 +86,10 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ### McViewer
 [McViewer](https://github.com/thomasfuhringer/oxygen/tree/master/Static) is a simple viewer for Windows. Nothing to install, just one file.
+
+### Markdowner
+[Markdowner](http://www.jezra.net/projects/markdowner) is a simple open-source Python/GTK-based editor/viewer for Linux; includes live preview. [Launchpad](https://launchpad.net/markdowner).  
+`bzr checkout 'http://bazaar.launchpad.net/~jezra/markdowner/trunk/' markdowner`
+
+### Markdown-editor
+[Markdown-editor](https://github.com/tam7t/markdown-editor)  is a simple open-source Python/GTK-based editor/viewer for Linux; includes live preview.
