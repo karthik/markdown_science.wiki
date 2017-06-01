@@ -92,4 +92,4 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 `bzr checkout 'http://bazaar.launchpad.net/~jezra/markdowner/trunk/' markdowner`
 
 ### Markdown-editor
-[Markdown-editor](https://github.com/tam7t/markdown-editor)  is a simple open-source Python/GTK-based editor/viewer for Linux; includes live preview.
+[Markdown-editor](https://github.com/tam7t/markdown-editor) is a simple open-source Python/QT-based editor/viewer for Linux; includes live preview.
