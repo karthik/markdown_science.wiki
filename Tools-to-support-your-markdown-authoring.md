@@ -47,7 +47,6 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 [uText](https://www.atareao.es/apps/utext-un-editor-de-texto-markdown-para-ubuntu/) is an open-source Python/GTK3-based light markdown editor fo Linux; includes live preview (Ubuntu & Debian packages available). [link2](http://ubuntuhandbook.org/index.php/2015/08/utext-markdown-editor-ubuntu-15-04-14-04/), [Launchpad](https://launchpad.net/~atareao/+archive/ubuntu/utext), [Github](https://github.com/atareao/utext).
 
 ### Qute
-
 [Qute](https://github.com/fbreuer/qute), is an open source, platform-independent Mozilla-Chromeless-based editor for Markdown with MathJax-integrated live-preview.
 
 ### CuteMarkEd
@@ -57,11 +56,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ## Web-based applications
 
 ### Code block helper
-
 [Tabs To Spaces Converter / Code block formatter](http://tabstospaces.com) is an open source web tool that easily converts tabs to spaces or adds 4 spaces infront of every row to easily paste code from an IDE to markdown and have it formatted as a codeblock.
 
 ### Dillinger.io
-
 [Dillinger.io](http://dillinger.io/) is a web-based Markdown editor.
 
 ### Markdown tables generator 
@@ -72,7 +69,6 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 [Markable](http://markable.in/) is another web-based markdown editor with export and integration options.
 
 ### StackEdit
-
 [StackEdit](http://benweet.github.io/stackedit/) is an open source web app with cloud sync, local storage. It uses Stackexchange's PageDown implementation.
 
 ## Previewers
@@ -81,7 +77,6 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 [Marked](http://markedapp.com) is a markdown previewer for OS X.
 
 ### TextMate
-
 [TextMate](http://macromates.com) is a commercial text editor for OS/X, which includes a built-in Markdown previewer that can be invoked with a single keystroke.
 
 ### McViewer
@@ -92,4 +87,7 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 `bzr checkout 'http://bazaar.launchpad.net/~jezra/markdowner/trunk/' markdowner`
 
 ### Markdown-editor
-[Markdown-editor](https://github.com/tam7t/markdown-editor) is a simple open-source Python/QT-based editor/viewer for Linux; includes live preview.
+[Markdown-editor](https://github.com/tam7t/markdown-editor) is a simple open-source Python/Qt-based editor/viewer for Linux; includes live preview.
+
+### QOwnNotes
+[QOwnNotes](http://www.qownnotes.org) is an open-source Qt-based file notepad with markdown support and ownCloud integration for Linux, Windows, OS X; includes live preview.
