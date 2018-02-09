@@ -10,6 +10,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ## Standalone applications
 
+### Visual Studio Code + Markdown All in One
+[VS Code](https://code.visualstudio.com/) is a flexible text editor which supports Markdown by default. It is also extensible and by adding [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) extension it becomes a Markdown power-horse. By supporting GitHub-flavored Markdown and shortcuts, outlining and ToC, it becomes an universal formatted-text editor and can be used for a variety of purposes.
+
 ### Atom
 [Atom](https://atom.io) is "a hackable text editor for the 21st Century," with a vibrant community, built-in package manager, integrated Markdown previewer, and more. 
 
